@@ -20,9 +20,14 @@ jobs:
       - name: Check out source
         uses: actions/checkout@v4
         with:
-          ref: ${{ inputs.source_ref }}
+          ref: e172b9b
           submodules: recursive
-
+          
+      - name: Show source version
+        run: |
+          git log -1 --oneline
+          git submodule status
+          
       - name: Build Docker image
         run: docker build -t infinitime-build ./docker
 
