@@ -20,8 +20,10 @@ jobs:
       - name: Check out source
         uses: actions/checkout@v4
         with:
-          ref: e172b9b
+          repository: InfiniTimeOrg/InfiniTime
+          ref: 1.16.1
           submodules: recursive
+          fetch-depth: 0
           
       - name: Show source version
         run: |
